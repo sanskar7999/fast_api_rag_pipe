@@ -9,3 +9,5 @@ langchain-text-splitters
 langchain-google-genai
 streamlit
 requests
+pytest
+httpx
