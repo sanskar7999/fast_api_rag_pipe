@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+venv/
+.venv/
+grow_fast_env/
+.git/
+.env
+.python-version
