@@ -9,6 +9,9 @@ on:
     branches:
       - main
 
+env:
+  GOOGLE_API_KEY: ${{ secrets.GOOGLE_API_KEY }}
+
 #jobs to execute
 jobs:
   test:
@@ -26,6 +29,7 @@ jobs:
         uses: actions/setup-python@v6
         with:
           python-version: "3.12"
+          cache: pip
         
       #step 3 install dependencies
       - name: Install dependencies
